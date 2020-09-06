@@ -5,4 +5,4 @@ TechStack
 * Solidity for writing blockchain contracts
 * Node.js for business logic
 * html/javascript for front-end
-* upload files on ipfs decentralised system
+* upload files on ipfs decentralized system
