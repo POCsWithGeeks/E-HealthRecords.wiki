@@ -4,6 +4,6 @@ Here are the tech stack details
 
  - Smart contract(Solidity language),
  - Front-End Html forms,JavaScript and React.
- - Backend - Ipfs and node server
+ - Backend - Ipfs storage and node server
 
 
