@@ -8,4 +8,4 @@ Welcome to the E-HealthRecords wiki!
 * upload files on ipfs decentralized system
 
 # Code Walkthrough 
-Solidity Files## 
+## Solidity Files## 
